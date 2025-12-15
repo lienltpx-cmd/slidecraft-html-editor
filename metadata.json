@@ -1,0 +1,5 @@
+{
+  "name": "SlideCraft HTML Editor",
+  "description": "A client-side WYSIWYG editor for HTML slides. Upload HTML/Text files, edit text inline, replace images via click, and export the result. Features optional AI-powered text refinement.",
+  "requestFramePermissions": []
+}
